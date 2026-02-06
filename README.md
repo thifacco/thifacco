@@ -6,7 +6,7 @@
 
 - 📚 Estou estudando React e Next.js
 
-- ⚡ Curto conversar sobre tecnologia, dinheiro e motocicletas
+- 🤘 Curto conversar sobre tecnologia, dinheiro e motocicletas
 
 - 📌 Confira meus repos
 
