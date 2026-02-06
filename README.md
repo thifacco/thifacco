@@ -1,8 +1,8 @@
 # Olá, eu sou Tiago Facco
 
-#### Engenheiro de Software Sr | Especialista em Front-end
+#### Analista Engenharia TI SR | Especialista em Front-end
 
-- 👨🏻‍💻 Desenvolvo aplicações front-end e webview com Angular no Itaú
+- 👨🏻‍💻 Desenvolvo aplicações micro front-end e webview com Angular no Itaú
 
 - 📚 Estou estudando React e Next.js
 
