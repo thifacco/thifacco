@@ -2,7 +2,7 @@
 
 #### Analista Engenharia TI SR | Especialista em Front-end
 
-- 👨🏻‍💻 Desenvolvo aplicações micro front-end e webview com Angular no Itaú
+- 👨🏻‍💻 Desenvolvo aplicações MFE e Web View com Angular no Itaú
 
 - 📚 Estou estudando React e Next.js
 
