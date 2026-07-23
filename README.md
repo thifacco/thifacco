@@ -3,10 +3,15 @@
 ### Senior Front-end Engineer | Angular | React | TypeScript
 
 • Angular 17+
+
 • React 19 + Next.js
+
 • Micro Front-end
+
 • NgRx | RxJS | Zustand
+
 • Jest | Cypress
+
 • IA aplicada ao desenvolvimento (Copilot, StackSpot AI e Devin)
 
 Atualmente desenvolvendo aplicações críticas para Crédito Imobiliário no Itaú Unibanco.
