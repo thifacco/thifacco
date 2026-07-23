@@ -1,4 +1,4 @@
-#👋 Olá! Sou Tiago Facco
+# Olá! Sou Tiago Facco
 
 ### Senior Front-end Engineer | Angular | React | TypeScript
 
