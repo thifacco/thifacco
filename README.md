@@ -2,18 +2,6 @@
 
 ### Senior Front-end Engineer | Angular | React | TypeScript
 
-• Angular 17+
-
-• React 19 + Next.js
-
-• Micro Front-end
-
-• NgRx | RxJS | Zustand
-
-• Jest | Cypress
-
-• IA aplicada ao desenvolvimento (Copilot, StackSpot AI e Devin)
-
 Atualmente desenvolvendo aplicações críticas para Crédito Imobiliário no Itaú Unibanco.
 
 [![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tiagofacco/)
