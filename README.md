@@ -1,6 +1,6 @@
 # Olá! Sou Tiago Facco
 
-### Senior Front-end Engineer | Angular | React | TypeScript
+### Senior Front-end Engineer | Angular + React + Next.js + TypeScript
 
 Atualmente desenvolvendo aplicações críticas para Crédito Imobiliário no Itaú Unibanco.
 
