@@ -2,7 +2,7 @@
 
 ### Senior Front-end Engineer | Angular + React + Next.js + TypeScript + AI Agents
 
-Atualmente desenvolvendo aplicações críticas para Crédito Imobiliário no Itaú Unibanco.
+Atualmente desenvolvendo aplicações críticas na Unimed CNU.
 
 [![image](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tiagofacco/)
 [![image](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/thifacco/)
