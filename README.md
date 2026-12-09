@@ -1,6 +1,6 @@
 # Olá! Sou Tiago Facco
 
-### Senior Front-end Engineer | Angular + React + Next.js + TypeScript + AI Agents
+### Senior Front-end Engineer
 
 Atualmente desenvolvendo aplicações críticas na Unimed CNU.
 
